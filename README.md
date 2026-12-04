@@ -11,6 +11,8 @@ An open-source billet aluminum engine block for the Honda D-series (D16), design
 | `cad/` | STEP (any CAD) and F3D (Fusion) exports of the current model |
 | `drawings/` | PDF drawings |
 | `probe-data/` | Raw CNC12 digitize files from a stock D16 block |
+| `scans/` | 3D scans of stock D16 blocks and parts (STL/OBJ/PLY) |
+| `print/` | 3D-printable test-fit models, templates and jigs |
 | `docs/` | Design notes, what's measured vs estimated, machining notes |
 
 **View in browser:** _(Fusion public link goes here)_
@@ -37,8 +39,16 @@ The most useful contributions right now are **real measurements from stock D16 b
 - Oil pump and water pump bolt patterns
 - Oil pan rail outline and bolt pattern
 - Engine mount and bracket boss locations
+- **3D scans** of a stock D16 block (whole block or just the transmission face, front face, oil pan rail or sides)
+- **Test prints** of the fit-check models: print one, try it on your stock parts, and report what doesn't line up
 
 See [CONTRIBUTING.md](CONTRIBUTING.md) for how to send them in.
+
+## 3D scanning and 3D printing
+
+**Scans** fill in what the probe data doesn't cover yet. They're used as reference to trace and check the CAD, not as final geometry: a scan tells us where a feature is, then the feature gets modeled cleanly. See [docs/3d-scanning.md](docs/3d-scanning.md).
+
+**Printed parts** are for checking fit before cutting aluminum: deck and pan rail templates, bolt pattern checkers, and a scale model of the block. **Printed parts are not engine parts.** See [docs/3d-printing.md](docs/3d-printing.md).
 
 ## License
 
