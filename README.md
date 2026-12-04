@@ -2,6 +2,8 @@
 
 An open-source billet aluminum engine block for the Honda D-series (D16), designed to be machined on a 3-axis CNC mill.
 
+![D16 billet block](images/render-iso.png)
+
 > **Status: early design (v0.1). Not ready to machine.** Many dimensions are still estimates. Read [docs/measured-vs-estimated.md](docs/measured-vs-estimated.md) before trusting any number in this model.
 
 ## What's here
@@ -15,7 +17,13 @@ An open-source billet aluminum engine block for the Honda D-series (D16), design
 | `print/` | 3D-printable test-fit models, templates and jigs |
 | `docs/` | Design notes, what's measured vs estimated, machining notes |
 
-**View in browser:** _(Fusion public link goes here)_
+**View in your browser (no account needed, downloads allowed):** https://a360.co/4jX587b
+
+**Download:** [STEP](cad/d16-billet-block.step) (any CAD) · [F3D](cad/d16-billet-block.f3d) (Fusion)
+
+| | |
+|---|---|
+| ![Other side](images/render-iso-2.png) | ![Underside](images/render-bottom-iso.png) |
 
 ## Basic specs
 
